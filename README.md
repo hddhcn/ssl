@@ -14,7 +14,3 @@ bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/ssl/main/install-ssl.sh
 
 
 
-bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/acme-yg/main/acme.sh)
-
-bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/ssl/main/install-ssl.sh)
-https://github.com/hddhcn/ssl.git
