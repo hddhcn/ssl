@@ -12,3 +12,6 @@ sudo bash install-ssl.sh
 * Fedora：dnf install -y curl wget
 * CentOS/Rocky/Almalinux/Oracle-linux/Amazon-linux：yum install -y curl wget
 
+
+
+bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/acme-yg/main/acme.sh)
