@@ -3,7 +3,7 @@
 
 ### 一键脚本
 ```bash
-sudo bash install-ssl.sh
+bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/ssl/main/install-ssl.sh)
 ```
 
 * 若提示没有curl或wget，先安装即可
@@ -15,3 +15,6 @@ sudo bash install-ssl.sh
 
 
 bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/acme-yg/main/acme.sh)
+
+bash <(curl -Ls https://raw.githubusercontent.com/hddhcn/ssl/main/install-ssl.sh)
+https://github.com/hddhcn/ssl.git
